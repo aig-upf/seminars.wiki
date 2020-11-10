@@ -4,6 +4,8 @@
 
 | Date | Speaker |
 | --- | --- |
+| 30/10/20 | Hector/Anders |
+| 06/11/20 | Vicenç/Gergely |
 | 13/11/20 |  |
 | 20/11/20 | Silvia Butti |
 | 27/11/20 |  |
