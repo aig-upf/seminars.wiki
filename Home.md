@@ -14,9 +14,9 @@
 | 22/01/21 |  |
 | 29/01/21 | (COLT deadline)  |
 | 05/02/21 | Miquel Junyent |
-| 12/02/21 |  |
-| 19/02/21 | Mastane Achab |
-| 26/02/21 |  |
+| 12/02/21 | Joan Bas |
+| 19/02/21 | Miquel Junyent |
+| 26/02/21 | Mastane Achab |
 | 05/03/21 |  |
 | 12/03/21 |  |
 | 19/03/21 |  |
