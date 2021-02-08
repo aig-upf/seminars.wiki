@@ -7,7 +7,7 @@
 | 30/10/20 | Hector/Anders | Overview of Recent Research |
 | 06/11/20 | Vicenç/Gergely | Overview of Recent Research |
 | 13/11/20 | Guillem Francès | Francès, G., Bonet, B. & Geffner, H. Learning General Policies from Small Examples Without Supervision. Under review. |
-| 20/11/20 | Silvia Butti | Butti, S., & Dalmau, V. (2020). [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). arXiv preprint arXiv:2007.13594.
+| 20/11/20 | Silvia Butti | Butti, S. & Dalmau, V. (2020). [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). arXiv preprint arXiv:2007.13594.
 | 27/11/20 | Hector Geffner |
 | 04/12/20 | Martí Sánchez |
 | 05/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). arXiv preprint arXiv:2101.06177.
