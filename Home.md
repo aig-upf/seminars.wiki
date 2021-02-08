@@ -10,7 +10,7 @@
 | 20/11/20 | Silvia Butti | Butti, S., & Dalmau, V. (2020). [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). arXiv preprint arXiv:2007.13594.
 | 27/11/20 | Hector Geffner |
 | 04/12/20 | Martí Sánchez |
-| 05/02/21 | Miquel Junyent |
+| 05/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). arXiv preprint arXiv:2101.06177.
 | 12/02/21 | Joan Bas |
 | 19/02/21 | Miquel Junyent |
 | 26/02/21 | Mastane Achab |
