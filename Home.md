@@ -11,9 +11,9 @@
 | 27/11/20 | Hector Geffner |
 | 04/12/20 | Martí Sánchez | Overview of Recent Research
 | 05/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). arXiv preprint arXiv:2101.06177.
-| 12/02/21 | Joan Bas |
+| 12/02/21 | Joan Bas | Bas-Serrano, J., Curi, S., Krause, A. & Neu, G. [Logistic Q-learning](https://arxiv.org/abs/2010.11151). arXiv preprint arXiv:2010.11151.
 | 19/02/21 | Miquel Junyent |
 | 26/02/21 | Mastane Achab |
 | 05/03/21 | Julia Olkhovskaya |
 | 12/03/21 |  |
-| 19/03/21 |  |
+| 19/03/21 | Javier Segovia |
