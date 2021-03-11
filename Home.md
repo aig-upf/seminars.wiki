@@ -14,7 +14,6 @@
 | 12/02/21 | Joan Bas | Bas-Serrano, J., Curi, S., Krause, A. & Neu, G. [Logistic Q-learning](https://arxiv.org/abs/2010.11151). arXiv preprint arXiv:2010.11151.
 | 19/02/21 | Miquel Junyent |
 | 26/02/21 | Mastane Achab |
-| 05/03/21 | Julia Olkhovskaya | [Efficient and robust algorithms for
-adversarial linear contextual bandits](http://proceedings.mlr.press/v125/neu20b/neu20b.pdf). COLT 2020.
-| 12/03/21 | Daniel Furelos | [Induction and Exploitation of Subgoal Automata for Reinforcement Learning](https://jair.org/index.php/jair/article/view/12372/26668). AAAI 2020/JAIR 2021.
+| 05/03/21 | Julia Olkhovskaya | Neu, G. & Olkhovskaya, J. [Efficient and robust algorithms for adversarial linear contextual bandits](http://proceedings.mlr.press/v125/neu20b/neu20b.pdf). COLT 2020.
+| 12/03/21 | Daniel Furelos | Furelos-Blanco, D., Law, M., Jonsson, A., Broda, K. & Russo, A. [Induction and Exploitation of Subgoal Automata for Reinforcement Learning](https://jair.org/index.php/jair/article/view/12372/26668). AAAI 2020/JAIR 2021.
 | 19/03/21 | Javier Segovia |
