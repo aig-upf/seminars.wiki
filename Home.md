@@ -16,5 +16,5 @@
 | 26/02/21 | Mastane Achab |
 | 05/03/21 | Julia Olkhovskaya | Neu, G. & Olkhovskaya, J. [Efficient and robust algorithms for adversarial linear contextual bandits](http://proceedings.mlr.press/v125/neu20b/neu20b.pdf). COLT 2020.
 | 12/03/21 | Daniel Furelos | Furelos-Blanco, D., Law, M., Jonsson, A., Broda, K. & Russo, A. [Induction and Exploitation of Subgoal Automata for Reinforcement Learning](https://jair.org/index.php/jair/article/view/12372/26668). AAAI 2020/JAIR 2021.
-| 19/03/21 | Javier Segovia |
+| 19/03/21 | Javier Segovia | Segovia-Aguas, J., Jiménez, S. & Jonsson, A. [Generalized Planning as Heuristic Search](https://arxiv.org/abs/2103.14434). ICAPS 2021.
 | 26/03/21 | Gergely Neu |
