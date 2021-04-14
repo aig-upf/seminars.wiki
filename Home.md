@@ -1,5 +1,5 @@
 
-# AI/ML Seminars
+# AI/ML Seminars 2020-21
 
 
 | Date | Speaker | Topic |
