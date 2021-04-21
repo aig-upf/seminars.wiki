@@ -19,7 +19,7 @@
 | 19/03/21 | Javier Segovia | Segovia-Aguas, J., Jiménez, S. & Jonsson, A. [Generalized Planning as Heuristic Search](https://arxiv.org/abs/2103.14434). ICAPS 2021.
 | 26/03/21 | Gergely Neu | Neu, G. [Information-Theoretic Generalization Bounds for Stochastic Gradient Descent](https://arxiv.org/abs/2102.00931). arXiv preprint arXiv:2102.00931.
 | 16/04/21 | Dominik Drexler |
-| 23/04/21 | 
+| 23/04/21 | Ivan Daniel Rodríguez
 | 30/04/21 | 
 | 07/05/21 | 
 | 14/05/21 | 
