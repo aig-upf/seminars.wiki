@@ -10,9 +10,9 @@
 | 20/11/20 | Silvia Butti | Butti, S. & Dalmau, V. [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). arXiv preprint arXiv:2007.13594.
 | 27/11/20 | Hector Geffner |
 | 04/12/20 | Martí Sánchez | Overview of Recent Research
-| 05/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). arXiv preprint arXiv:2101.06177.
+| 05/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). ICAPS 2021.
 | 12/02/21 | Joan Bas | Bas-Serrano, J., Curi, S., Krause, A. & Neu, G. [Logistic Q-learning](https://arxiv.org/abs/2010.11151). arXiv preprint arXiv:2010.11151.
-| 19/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). arXiv preprint arXiv:2101.06177.
+| 19/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). ICAPS 2021.
 | 26/02/21 | Mastane Achab |
 | 05/03/21 | Julia Olkhovskaya | Neu, G. & Olkhovskaya, J. [Efficient and robust algorithms for adversarial linear contextual bandits](http://proceedings.mlr.press/v125/neu20b/neu20b.pdf). COLT 2020.
 | 12/03/21 | Daniel Furelos | Furelos-Blanco, D., Law, M., Jonsson, A., Broda, K. & Russo, A. [Induction and Exploitation of Subgoal Automata for Reinforcement Learning](https://jair.org/index.php/jair/article/view/12372/26668). AAAI 2020/JAIR 2021.
