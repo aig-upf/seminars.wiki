@@ -20,7 +20,7 @@
 | 26/03/21 | Gergely Neu | Neu, G. [Information-Theoretic Generalization Bounds for Stochastic Gradient Descent](https://arxiv.org/abs/2102.00931). arXiv preprint arXiv:2102.00931.
 | 16/04/21 | Dominik Drexler |
 | 23/04/21 | Ivan Daniel Rodríguez | Rodriguez, I. D., Bonet, B., Sardina, S. & Geffner H. [Flexible FOND Planning with Explicit Fairness Assumptions](https://arxiv.org/abs/2103.08391). ICAPS 2021.
-| 30/04/21 | Anders Jonsson | Fast Stochastic Kalman Gradient Descent for Reinforcement Learning. L4DC 2021.
+| 30/04/21 | Anders Jonsson | Totaro, S. & Jonsson, A. Fast Stochastic Kalman Gradient Descent for Reinforcement Learning. L4DC 2021.
 | 04/06/21 | 
 | 11/06/21 | 
 | 18/06/21 | 
