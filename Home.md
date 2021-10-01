@@ -22,4 +22,4 @@
 | 23/04/21 | Ivan Daniel Rodríguez | Rodriguez, I. D., Bonet, B., Sardina, S. & Geffner H. [Flexible FOND Planning with Explicit Fairness Assumptions](https://arxiv.org/abs/2103.08391). ICAPS 2021.
 | 30/04/21 | Anders Jonsson | Totaro, S. & Jonsson, A. Fast Stochastic Kalman Gradient Descent for Reinforcement Learning. L4DC 2021.
 | 18/06/21 | Giuseppe De Giacomo | Merging Reasoning and Learning in Autonomous Agents [(several papers from here)](http://www.diag.uniroma1.it/degiacom/papers.html).
-| 25/06/21 | Guillermo Infante | Infante, G., Jonsson, A., Gómez, V. [Globally Optimal Hierarchical Reinforcement Learning for Linearly-Solvable Markov Decision Processes](https://arxiv.org/pdf/2106.15380.pdf).
+| 02/07/21 | Guillermo Infante | Infante, G., Jonsson, A., Gómez, V. [Globally Optimal Hierarchical Reinforcement Learning for Linearly-Solvable Markov Decision Processes](https://arxiv.org/pdf/2106.15380.pdf).
