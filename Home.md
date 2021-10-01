@@ -1,6 +1,12 @@
 
-# AI/ML Seminars 2020-21
 
+# AI/ML Seminars 2021-22
+
+| Date | Speaker | Topic |
+| --- | --- | --- |
+| 15/10/21 | Hector Geffner |  |
+
+# AI/ML Seminars 2020-21
 
 | Date | Speaker | Topic |
 | --- | --- | --- |
