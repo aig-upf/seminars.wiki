@@ -18,8 +18,7 @@
 | 12/03/21 | Daniel Furelos | Furelos-Blanco, D., Law, M., Jonsson, A., Broda, K. & Russo, A. [Induction and Exploitation of Subgoal Automata for Reinforcement Learning](https://jair.org/index.php/jair/article/view/12372/26668). AAAI 2020/JAIR 2021.
 | 19/03/21 | Javier Segovia | Segovia-Aguas, J., Jiménez, S. & Jonsson, A. [Generalized Planning as Heuristic Search](https://arxiv.org/abs/2103.14434). ICAPS 2021.
 | 26/03/21 | Gergely Neu | Neu, G. [Information-Theoretic Generalization Bounds for Stochastic Gradient Descent](https://arxiv.org/abs/2102.00931). COLT 2021.
-| 16/04/21 | Dominik Drexler | Drexler, D., Seipp, J., Geffner, H. [Expressing and Exploiting the Common Subgoal Structure
-of Classical Planning Domains Using Sketches](https://arxiv.org/pdf/2105.04250.pdf). KR 2021.
+| 16/04/21 | Dominik Drexler | Drexler, D., Seipp, J., Geffner, H. [Expressing and Exploiting the Common Subgoal Structure of Classical Planning Domains Using Sketches](https://arxiv.org/pdf/2105.04250.pdf). KR 2021.
 | 23/04/21 | Ivan Daniel Rodríguez | Rodriguez, I. D., Bonet, B., Sardina, S. & Geffner H. [Flexible FOND Planning with Explicit Fairness Assumptions](https://arxiv.org/abs/2103.08391). ICAPS 2021.
 | 30/04/21 | Anders Jonsson | Totaro, S. & Jonsson, A. [Fast Stochastic Kalman Gradient Descent for Reinforcement Learning](http://proceedings.mlr.press/v144/totaro21a/totaro21a.pdf). L4DC 2021.
 | 18/06/21 | Giuseppe De Giacomo | Merging Reasoning and Learning in Autonomous Agents [(several papers from here)](http://www.diag.uniroma1.it/degiacom/papers.html).
