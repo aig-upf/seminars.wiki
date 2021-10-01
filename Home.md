@@ -7,11 +7,11 @@
 | 30/10/20 | Hector/Anders | Overview of Recent Research |
 | 06/11/20 | Vicenç/Gergely | Overview of Recent Research |
 | 13/11/20 | Guillem Francès | Francès, G., Bonet, B. & Geffner, H. [Learning General Policies from Small Examples Without Supervision](https://arxiv.org/abs/2101.00692). AAAI 2021. |
-| 20/11/20 | Silvia Butti | Butti, S. & Dalmau, V. [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). arXiv preprint arXiv:2007.13594.
+| 20/11/20 | Silvia Butti | Butti, S. & Dalmau, V. [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). STACS 2021.
 | 27/11/20 | Hector Geffner |
 | 04/12/20 | Martí Sánchez | Overview of Recent Research
 | 05/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). ICAPS 2021.
-| 12/02/21 | Joan Bas | Bas-Serrano, J., Curi, S., Krause, A. & Neu, G. [Logistic Q-learning](https://arxiv.org/abs/2010.11151). arXiv preprint arXiv:2010.11151.
+| 12/02/21 | Joan Bas | Bas-Serrano, J., Curi, S., Krause, A. & Neu, G. [Logistic Q-learning](https://arxiv.org/abs/2010.11151). AISTATS 2021.
 | 19/02/21 | Miquel Junyent | Junyent, M., Gómez, V. & Jonsson, A. [Hierarchical Width-Based Planning and Learning](https://arxiv.org/abs/2101.06177). ICAPS 2021.
 | 26/02/21 | Mastane Achab |
 | 05/03/21 | Julia Olkhovskaya | Neu, G. & Olkhovskaya, J. [Efficient and robust algorithms for adversarial linear contextual bandits](http://proceedings.mlr.press/v125/neu20b/neu20b.pdf). COLT 2020.
