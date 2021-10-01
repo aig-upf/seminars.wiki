@@ -17,7 +17,7 @@
 | 05/03/21 | Julia Olkhovskaya | Neu, G. & Olkhovskaya, J. [Efficient and robust algorithms for adversarial linear contextual bandits](http://proceedings.mlr.press/v125/neu20b/neu20b.pdf). COLT 2020.
 | 12/03/21 | Daniel Furelos | Furelos-Blanco, D., Law, M., Jonsson, A., Broda, K. & Russo, A. [Induction and Exploitation of Subgoal Automata for Reinforcement Learning](https://jair.org/index.php/jair/article/view/12372/26668). AAAI 2020/JAIR 2021.
 | 19/03/21 | Javier Segovia | Segovia-Aguas, J., Jiménez, S. & Jonsson, A. [Generalized Planning as Heuristic Search](https://arxiv.org/abs/2103.14434). ICAPS 2021.
-| 26/03/21 | Gergely Neu | Neu, G. [Information-Theoretic Generalization Bounds for Stochastic Gradient Descent](https://arxiv.org/abs/2102.00931). arXiv preprint arXiv:2102.00931.
+| 26/03/21 | Gergely Neu | Neu, G. [Information-Theoretic Generalization Bounds for Stochastic Gradient Descent](https://arxiv.org/abs/2102.00931). COLT 2021.
 | 16/04/21 | Dominik Drexler |
 | 23/04/21 | Ivan Daniel Rodríguez | Rodriguez, I. D., Bonet, B., Sardina, S. & Geffner H. [Flexible FOND Planning with Explicit Fairness Assumptions](https://arxiv.org/abs/2103.08391). ICAPS 2021.
 | 30/04/21 | Anders Jonsson | Totaro, S. & Jonsson, A. [Fast Stochastic Kalman Gradient Descent for Reinforcement Learning](http://proceedings.mlr.press/v144/totaro21a/totaro21a.pdf). L4DC 2021.
