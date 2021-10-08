@@ -5,7 +5,7 @@
 | Date | Speaker | Topic |
 | --- | --- | --- |
 | 22/10/21 | Hector Geffner |  |
-| 22/10/21 | Jendrik & Dominik |  |
+| 29/10/21 | Jendrik & Dominik |  |
 
 # AI/ML Seminars 2020-21
 
