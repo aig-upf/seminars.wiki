@@ -4,7 +4,7 @@
 
 | Date | Speaker | Topic |
 | --- | --- | --- |
-| 22/10/21 | Hector Geffner |  |
+| 22/10/21 | Hector Geffner | [Target Languages (vs. Inductive Biases) for Learning to Act and Plan](http://lr2020.iit.demokritos.gr/speakers/index.html) |
 | 29/10/21 | Jendrik & Dominik |  |
 
 # AI/ML Seminars 2020-21
