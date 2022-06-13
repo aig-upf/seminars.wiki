@@ -8,6 +8,10 @@
 | 29/10/21 | Jendrik & Dominik | Planning tools ([tarski](https://tarski.readthedocs.io/en/latest/), [sse](https://gitlab.com/rleap-project/guillem/sse), [dlplan](https://github.com/rleap-project/dlplan)) |
 | 12/11/21 | Simon Ståhlberg | [Learning Generalized Unsolvability Heuristics for Classical Planning](https://www.ijcai.org/proceedings/2021/0574.pdf) |
 | 19/11/21 | Erwan Lecarpentier | [Lipschitz lifelong reinforcement learning](https://ojs.aaai.org/index.php/AAAI/article/view/17006/16813&usg=AOvVaw29aoPtQrgRNsx2JWkij3Hz) |
+| 26/11/21 | Murugeswari Issakkimuthu | [The Choice Function Framework for Online Policy Improvement](https://arxiv.org/pdf/1910.00614.pdf) |
+| 03/12/21 | Jesús García Ramírez | [Multi-source Transfer Learning for Deep Reinforcement Learning](https://dl.acm.org/doi/abs/10.1007/978-3-030-77004-4_13) |
+| 17/12/21 | Lingwei Zhu | [Ensuring Monotonic Policy Improvement
+in Entropy-regularized Value-based Reinforcement Learning](https://arxiv.org/pdf/2008.10806.pdf) |
 
 # AI/ML Seminars 2020-21
 
