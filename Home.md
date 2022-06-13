@@ -11,6 +11,12 @@
 | 26/11/21 | Murugeswari Issakkimuthu | Issakkimuthu, M., Fern, A., Tadepalli, P. [The Choice Function Framework for Online Policy Improvement](https://arxiv.org/pdf/1910.00614.pdf). AAAI 2020. |
 | 03/12/21 | Jesús García Ramírez | García Ramírez, J., Morales, E., Jair Escalante, H. [Multi-source Transfer Learning for Deep Reinforcement Learning.](https://dl.acm.org/doi/abs/10.1007/978-3-030-77004-4_13) |
 | 17/12/21 | Lingwei Zhu | Zhu, L., Matsubara, T. [Ensuring Monotonic Policy Improvement in Entropy-regularized Value-based Reinforcement Learning.](https://arxiv.org/pdf/2008.10806.pdf) |
+| 22/04/22 | Vincent Adam | Burt, D., Rasmussen, C. E., van der Wilk, M. [Convergence of Sparse Variational Inference in Gaussian Processes Regression.](https://jmlr.org/papers/volume21/19-1015/19-1015.pdf). JMLR 2020. |
+| 06/05/22 | Gergely Neu | Lugosi, G., Neu, G. [Generalization Bounds via Convex Analysis.](https://arxiv.org/pdf/2202.04985.pdf) COLT 2022. |
+| 13/05/22 | Dominik Drexler | Drexler, D., Seipp, J., Geffner, H. [Learning Sketches for Decomposing Planning Problems into Subproblems of Bounded Width.](https://arxiv.org/pdf/2203.14852.pdf) ICAPS 2022. |
+| 27/05/22 | Simon Ståhlberg | Ståhlberg, S., Bonet, B., Geffner, H. [Learning General Optimal Policies with Graph Neural Networks: Expressive Power, Transparency, and Limits.](https://arxiv.org/pdf/2109.10129.pdf) ICAPS 2022. |
+| 03/06/22 | Matteo Papini | Papini, M., Pirotta, M., Restelli, M. [Smoothing Policies and Safe Policy Gradients.](https://arxiv.org/pdf/1905.03231.pdf) |
+| 10/06/22 | Vincent Adam | Burt, D., Rasmussen, C. E., van der Wilk, M. [Convergence of Sparse Variational Inference in Gaussian Processes Regression.](https://jmlr.org/papers/volume21/19-1015/19-1015.pdf). JMLR 2020. |
 
 # AI/ML Seminars 2020-21
 
