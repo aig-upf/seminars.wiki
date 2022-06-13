@@ -5,7 +5,7 @@
 | Date | Speaker | Topic |
 | --- | --- | --- |
 | 22/10/21 | Hector Geffner | [Target Languages (vs. Inductive Biases) for Learning to Act and Plan.](http://lr2020.iit.demokritos.gr/speakers/index.html) |
-| 29/10/21 | Jendrik & Dominik | Planning tools ([tarski](https://tarski.readthedocs.io/en/latest/), [sse](https://gitlab.com/rleap-project/guillem/sse), [dlplan](https://github.com/rleap-project/dlplan)). |
+| 29/10/21 | Jendrik Seipp & Dominik Drexler | Planning tools ([tarski](https://tarski.readthedocs.io/en/latest/), [sse](https://gitlab.com/rleap-project/guillem/sse), [dlplan](https://github.com/rleap-project/dlplan)). |
 | 12/11/21 | Simon Ståhlberg | Ståhlberg, S., Francès, G., Seipp, J. [Learning Generalized Unsolvability Heuristics for Classical Planning](https://www.ijcai.org/proceedings/2021/0574.pdf). IJCAI 2021. |
 | 19/11/21 | Erwan Lecarpentier | Lecarpentier, E., Abel, D., Asadi, K., Jinnai, Y., Rachelson, E., Littman, M. [Lipschitz lifelong reinforcement learning](https://ojs.aaai.org/index.php/AAAI/article/view/17006/16813&usg=AOvVaw29aoPtQrgRNsx2JWkij3Hz). AAAI 2021. |
 | 26/11/21 | Murugeswari Issakkimuthu | Issakkimuthu, M., Fern, A., Tadepalli, P. [The Choice Function Framework for Online Policy Improvement](https://arxiv.org/pdf/1910.00614.pdf). AAAI 2020. |
