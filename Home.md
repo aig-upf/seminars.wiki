@@ -22,8 +22,8 @@
 
 | Date | Speaker | Topic |
 | --- | --- | --- |
-| 30/10/20 | Hector Geffner/Anders Jonsson | Overview of Recent Research |
-| 06/11/20 | Vicenç Gómez/Gergely Neu | Overview of Recent Research |
+| 30/10/20 | Hector Geffner & Anders Jonsson | Overview of Recent Research |
+| 06/11/20 | Vicenç Gómez & Gergely Neu | Overview of Recent Research |
 | 13/11/20 | Guillem Francès | Francès, G., Bonet, B. & Geffner, H. [Learning General Policies from Small Examples Without Supervision](https://arxiv.org/abs/2101.00692). AAAI 2021. |
 | 20/11/20 | Silvia Butti | Butti, S. & Dalmau, V. [The Complexity of the Distributed Constraint Satisfaction Problem](https://arxiv.org/pdf/2007.13594.pdf). STACS 2021.
 | 27/11/20 | Hector Geffner |
