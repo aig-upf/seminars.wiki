@@ -15,7 +15,7 @@
 | 06/05/22 | Gergely Neu | Lugosi, G., Neu, G. [Generalization Bounds via Convex Analysis.](https://arxiv.org/pdf/2202.04985.pdf) COLT 2022. |
 | 13/05/22 | Dominik Drexler | Drexler, D., Seipp, J., Geffner, H. [Learning Sketches for Decomposing Planning Problems into Subproblems of Bounded Width.](https://arxiv.org/pdf/2203.14852.pdf) ICAPS 2022. |
 | 27/05/22 | Simon Ståhlberg | Ståhlberg, S., Bonet, B., Geffner, H. [Learning General Optimal Policies with Graph Neural Networks: Expressive Power, Transparency, and Limits.](https://arxiv.org/pdf/2109.10129.pdf) ICAPS 2022. |
-| 03/06/22 | Matteo Papini | Papini, M., Pirotta, M., Restelli, M. [Smoothing Policies and Safe Policy Gradients.](https://arxiv.org/pdf/1905.03231.pdf) |
+| 03/06/22 | Matteo Papini | Papini, M., Pirotta, M., Restelli, M. [Smoothing Policies and Safe Policy Gradients.](https://arxiv.org/abs/1905.03231) |
 | 10/06/22 | Vincent Adam | Burt, D., Rasmussen, C. E., van der Wilk, M. [Convergence of Sparse Variational Inference in Gaussian Processes Regression.](https://jmlr.org/papers/volume21/19-1015/19-1015.pdf). JMLR 2020. |
 
 # AI/ML Seminars 2020-21
